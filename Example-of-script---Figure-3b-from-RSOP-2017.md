@@ -1,4 +1,4 @@
-This is an example of application of ABBAS that reproduces the first result shown in Figure 3 from our [recent paper](https://www.researchgate.net/publication/315096594_Task_allocation_and_site_fidelity_jointly_influence_foraging_regulation_in_honey_bee_colonies) (currently under review). We will go through the process of running a [sample script](./Sample_script.py) and plot the result without assuming expert knowledge in Python.
+This is an example of application of ABBAS that reproduces the first result shown in Figure 3 from our [recent paper](https://www.researchgate.net/publication/315096594_Task_allocation_and_site_fidelity_jointly_influence_foraging_regulation_in_honey_bee_colonies) (currently under review). We will go through the process of running a [sample script](../blob/master/documentation/Submitted%20Paper/Sample_script.py) and plot the result without assuming expert knowledge in Python.
 
 We assume that Python is installed, as well as the dependencies described in [here](https://github.com/VandroiyLabs/ABBAS). We will update this section with more details as soon as our paper is accepted.
 
@@ -6,7 +6,7 @@ We assume that Python is installed, as well as the dependencies described in [he
 Setting up the simulation parameters
 ---
 
-In the [sample script](./Sample_script.py), between lines 8 and 16 the model parameters are defined. However, you will not need to change the code itself. They will be defined when you run this script. The more general idea is:
+In the [sample script](../blob/master/documentation/Submitted%20Paper/Sample_script.py), between lines 8 and 16 the model parameters are defined. However, you will not need to change the code itself. They will be defined when you run this script. The more general idea is:
 ```
 python Sample_script.py <TotalForagers> <NumScouts> <PerScouts> <PerRec> <NumPatches>
 ```
