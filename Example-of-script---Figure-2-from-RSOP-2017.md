@@ -1,1 +1,0 @@
-In this page, we describe how to reproduce the results shown in Figure 2 of [our paper published at the Royal Society Open Science](https://www.researchgate.net/publication/315096594_Task_allocation_and_site_fidelity_jointly_influence_foraging_regulation_in_honey_bee_colonies).
