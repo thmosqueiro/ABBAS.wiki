@@ -2,6 +2,7 @@
 
 #### [Wiki Home Page](https://github.com/thmosqueiro/ABBAS/wiki)
 #### [ODD: Simulation of honey bees foraging](https://github.com/thmosqueiro/ABBAS/wiki/ODD:-Simulation-of-honey-bees-foraging)
+#### [Installastion tips](https://github.com/thmosqueiro/ABBAS/wiki/Installation-tips)
 #### [Example of script Figure 2 from RSOP 2017](https://github.com/thmosqueiro/ABBAS/wiki/Example-of-script---Figure-2-from-RSOP-2017)
 
 ---
