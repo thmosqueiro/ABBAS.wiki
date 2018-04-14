@@ -18,10 +18,6 @@ paper](https://github.com/VandroiyLabs/ABBAS#relevant-papers) was used to study
 the joint impact of task allocation and behavioral persistence on collective
 behavior.
 
-
-#### We also [provide here](ODD/README.md) a description of our model using the Overview, Design concepts, and Details (ODD) protocol.
-
-
 <br />
 
 ## Relevant publications
